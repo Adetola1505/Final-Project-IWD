@@ -1,0 +1,157 @@
+* { box-sizing: border-box; }
+html,body { margin:0; padding:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; line-height:1.45; color:#222; background:#fafafa; }
+a { color:#0a66c2; text-decoration:none; }
+a:hover { text-decoration:underline; }
+
+/* ---------- Layout container ---------- */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+
+/* ---------- Header ---------- */
+header {
+  background: linear-gradient(90deg,#0f172a 0%, #0b2540 100%);
+  color: #fff;
+  padding: 1rem 0;
+  box-shadow: 0 2px 6px rgba(2,6,23,0.2);
+}
+header .container { display:flex; align-items:center; gap:1rem; justify-content:space-between; flex-wrap:wrap; }
+header h1 { font-size:1.25rem; margin:0; }
+
+/* ---------- Navigation ---------- */
+#menu-toggle {
+  display:none;
+  background:transparent;
+  border:2px solid rgba(255,255,255,0.12);
+  color:#fff;
+  padding:0.25rem 0.5rem;
+  border-radius:6px;
+  font-size:1.05rem;
+  cursor:pointer;
+}
+
+/* Desktop menu */
+.main-menu {
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  gap:0.5rem;
+  align-items:center;
+}
+.main-menu li a {
+  display:block;
+  padding:0.5rem 0.75rem;
+  border-radius:6px;
+  color:#fff;
+}
+.main-menu li a:hover, .main-menu li a:focus {
+  background:rgba(255,255,255,0.06);
+  outline: none;
+}
+
+/* ---------- Main content ---------- */
+main { padding: 1.5rem 0; }
+main h2 { font-size:1.2rem; margin-top:0.5rem; color:#0b2540; }
+
+/* Figures & responsive images */
+figure { margin:1rem 0; }
+figure img { max-width:100%; height:auto; display:block; border-radius:8px; }
+figcaption { font-size:0.9rem; color:#555; margin-top:0.25rem; }
+
+/* ---------- Tables (responsive) ---------- */
+.table-wrapper { overflow-x:auto; margin:1rem 0; border-radius:8px; }
+table { border-collapse:collapse; width:100%; min-width:600px; }
+th, td { text-align:left; padding:0.6rem; border-bottom:1px solid #e0e0e0; }
+th { background:#f5f7fb; }
+
+/* ---------- Lists / definition lists ---------- */
+dl { margin:0.5rem 0 1rem 0; }
+dt { font-weight:700; margin-top:0.5rem; }
+dd { margin:0 0 0.75rem 0.5rem; }
+
+/* ---------- Quiz form styles ---------- */
+.quiz-form {
+  background:#fff;
+  border-radius:10px;
+  padding:1rem;
+  box-shadow: 0 2px 10px rgba(12,17,31,0.05);
+  max-width:760px;
+}
+.quiz-form label { display:block; margin-bottom:0.4rem; font-weight:600; }
+.quiz-form input[type="text"],
+.quiz-form input[type="number"],
+.quiz-form select,
+.quiz-form textarea {
+  width:100%;
+  padding:0.6rem;
+  border:1px solid #d6d9e0;
+  border-radius:6px;
+  font-size:0.95rem;
+  margin-bottom:0.8rem;
+}
+.quiz-form .controls { display:flex; gap:0.6rem; flex-wrap:wrap; }
+.quiz-form button {
+  padding:0.6rem 0.9rem;
+  border-radius:8px;
+  border:0;
+  cursor:pointer;
+  background:#0a66c2;
+  color:#fff;
+  font-weight:600;
+}
+
+/* ---------- Footer ---------- */
+footer { padding:1rem 0; background:#f3f6fa; color:#333; font-size:0.95rem; }
+footer a { color:#0a66c2; }
+
+/* ---------- Media queries: 768px (tablet) and 480px (phone) ---------- */
+
+/* Tablet and smaller */
+@media (max-width: 768px) {
+  header .container { gap:0.5rem; }
+  header h1 { font-size:1rem; }
+
+  /* Show hamburger, hide default inline menu */
+  #menu-toggle { display:inline-block; }
+  .main-menu {
+    display:none;             /* hide by default on tablet/phone; script toggles it */
+    width:100%;
+    flex-direction:column;
+    gap:0;
+    margin-top:0.6rem;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    padding:0.5rem;
+    border-radius:8px;
+  }
+  .main-menu.show { display:flex; }
+
+  .main-menu li a {
+    padding:0.75rem 1rem;
+    color:#0f172a;
+    background: #fff;
+    margin: 0.25rem 0;
+    border-radius:6px;
+  }
+
+  /* Make container narrower */
+  .container { width:94%; }
+
+  /* Make tables collapse visually (table wrapper will allow horizontal scroll) */
+  table { min-width: 700px; }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  header h1 { font-size:0.95rem; }
+  .quiz-form { padding:0.75rem; }
+  .main-menu li a { font-size:0.95rem; padding:0.6rem 0.8rem; }
+  figure img { border-radius:6px; }
+}
+
+/* Utility classes */
+.hidden { display:none !important; }
+.center { text-align:center; }

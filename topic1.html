@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topic 1: Historical Evolution</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <h1>Historical Evolution of HTTP</h1>
+
+    <nav>
+      <button id="menu-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+      <ul id="main-nav" class="main-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="topic1.html">Topic 1</a></li>
+        <li><a href="topic2.html">Topic 2</a></li>
+        <li><a href="key-concepts.html">Key Concepts</a></li>
+        <li><a href="references.html">References</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="about.html">About</a></li>
+        
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+<main class="container">
+
+  <section>
+
+    <h2>The Hypertext Transfer Protocol (HTTP): Function & Purpose</h2>
+
+    <p>
+      HTTP began in the early 1990s as a simple protocol for sharing HTML documents on Tim Berners-Lee’s World Wide Web.
+      The first version, HTTP/0.9, used only one-line requests. HTTP/1.0 introduced headers and MIME types, while HTTP/1.1
+      added persistent connections, chunked transfers, and caching enhancements.
+    </p>
+
+    <p>
+      In 2015, HTTP/2 modernized communication with binary framing and multiplexing. The latest version, HTTP/3,
+      standardized in 2022, uses QUIC—a UDP-based protocol that improves performance, reduces latency, and supports better
+      connectivity on mobile networks.
+    </p>
+
+    <h2>How HTTP Works</h2>
+
+    <img src="images/client-server-diagram.png" alt="HTTP client-server diagram" class="responsive-img">
+
+    <ul>
+      <li>A client sends an HTTP request (method, path, headers).</li>
+      <li>The server responds with a status code, headers, and content.</li>
+      <li>Headers convey authentication, caching, cookies, and more.</li>
+    </ul>
+
+    <p>
+      HTTPS secures HTTP through TLS, protecting data integrity and privacy. Modern browsers now default to HTTPS.
+    </p>
+
+    <h2>Security & Privacy</h2>
+    <p>
+      TLS ensures encryption and authenticity. HTTP/3 strengthens security by integrating encryption directly into QUIC.
+      Meanwhile, privacy technologies such as DNS-over-HTTPS (DoH) increase user protection while raising debates about
+      visibility and data control.
+    </p>
+
+    <h2>Market & Ecosystem</h2>
+    <ul>
+      <li>All major browsers support HTTP/2 and HTTP/3.</li>
+      <li>Popular servers: Apache, Nginx, Caddy, Envoy.</li>
+      <li>CDNs (Cloudflare, Akamai) drive global adoption.</li>
+    </ul>
+
+    <h2>Developer Impact</h2>
+    <p>
+      Developers rarely need to change application logic for newer HTTP versions. Operators, however, must adjust network
+      monitoring and firewall behavior due to QUIC’s UDP-based design.
+    </p>
+
+    <h2>Conclusion</h2>
+    <p>
+      HTTP remains the foundation of the web. Its continued evolution improves speed, security, and reliability across all
+      devices and networks.
+    </p>
+
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>
+      My IT 3203 Project – <a href="https://ksuweb.github.io/IT3203/" target="_blank">GitHub Repository</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Key Concepts</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+  <h1>Key Concepts</h1>
+
+  <nav>
+    <button id="menu-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+    <ul id="main-nav" class="main-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="topic1.html">Topic 1</a></li>
+      <li><a href="topic2.html">Topic 2</a></li>
+      <li><a href="key-concepts.html" class="active">Key Concepts</a></li>
+      <li><a href="references.html">References</a></li>
+      <li><a href="quiz.html">quiz</a></li>
+      <li><a href="about.html">About</a></li>
+      
+    </ul>
+  </nav>
+</header>
+
+<main class="container">
+
+  <h2>Important Concepts of HTTP</h2>
+
+  <dl>
+
+    <dt><strong>Client–Server Communication</strong></dt>
+    <dd>
+      <p><strong>Meaning:</strong> HTTP works through a system where a client (browser) sends a request and the server sends a response.</p>
+      <p><strong>Example:</strong> When you visit google.com, your browser requests the page and Google’s servers return it.</p>
+    </dd>
+
+    <dt><strong>Request and Response</strong></dt>
+    <dd>
+      <p><strong>Meaning:</strong> Each HTTP exchange has a request and a response, both containing headers and a content body.</p>
+      <pre>
+Request: GET /index.html HTTP/1.1
+Response: HTTP/1.1 200 OK
+      </pre>
+    </dd>
+
+    <dt><strong>HTTP Methods</strong></dt>
+    <dd>
+      <p><strong>Meaning:</strong> Methods tell the server what action the client wants.</p>
+      <ul>
+        <li>GET – Retrieve data</li>
+        <li>POST – Send data</li>
+        <li>PUT – Update data</li>
+        <li>DELETE – Remove data</li>
+      </ul>
+    </dd>
+
+    <dt><strong>Status Codes</strong></dt>
+    <dd>
+      <p><strong>Meaning:</strong> Status codes tell the client the result of the request.</p>
+      <ul>
+        <li>200 OK</li>
+        <li>404 Not Found</li>
+        <li>500 Internal Server Error</li>
+      </ul>
+    </dd>
+
+    <dt><strong>HTTPS and Security</strong></dt>
+    <dd>
+      <p><strong>Meaning:</strong> HTTPS uses TLS encryption to keep data safe from attackers.</p>
+      <p><strong>Example:</strong> The lock icon 🔒 indicates the site is secure.</p>
+    </dd>
+
+    <dt><strong>Stateless Protocol</strong></dt>
+    <dd>
+      <p><strong>Meaning:</strong> HTTP does not remember previous requests unless cookies or sessions are used.</p>
+    </dd>
+
+    <dt><strong>Evolution of HTTP</strong></dt>
+    <dd>
+      <ul>
+        <li>HTTP/1.1 – Persistent connections</li>
+        <li>HTTP/2 – Multiplexing & better performance</li>
+        <li>HTTP/3 – Uses QUIC for faster mobile performance</li>
+      </ul>
+    </dd>
+
+  </dl>
+
+</main>
+
+<footer>
+  <p>My IT 3203 project —
+    <a href="https://ksuweb.github.io/IT3203/" target="_blank" rel="noopener">
+      GitHub Repository
+    </a>
+  </p>
+</footer>
+
+</body>
+</html>
